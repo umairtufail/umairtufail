@@ -59,6 +59,7 @@ From building multi agent workflows that reduce failures to fine tuning opensour
       <h3>🧮 Math2Code (RLVR)</h3>
       <p><b>Verified RL Training Stack</b></p>
       <p>Built the complete training + evaluation stack for a math LLM (GRPO on TRL). 22,796 deduplicated samples, oracle-verified gold solutions, sandbox pool sustaining 389 exec/s.</p>
+      <a href="https://github.com/umairtufail/Math2Code">View Repository →</a>
       <p>💰 Trained for <b>&lt; $100</b></p>
     </td>
   </tr>
