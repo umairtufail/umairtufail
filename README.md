@@ -54,6 +54,7 @@ From building multi agent workflows that reduce failures to fine tuning opensour
       <h3>⚡ Chatterbox Optimized</h3>
       <p><b>Systems Level TTS Engine</b></p>
       <p>Up to <b>4.5× faster inference</b> (RTF 0.59 → 0.13) via bucketed CUDA Graphs, bfloat16, and KV-cache tuning. Zero-hallucination pipeline deployed to RunPod.</p>
+      <a href="https://github.com/umairtufail/ChatterBox-Runpod">View Repository →</a>
     </td>
     <td width="50%" valign="top">
       <h3>🧮 Math2Code (RLVR)</h3>
